@@ -1,51 +1,55 @@
 # Hybrid CNN-LSTM Deep Learning Architecture: Vision & NLP Studio
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sohailahmed-bsrh-hybrid-cnn-lstm-architecture-app-l7c9yd.streamlit.app/)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![PyTorch & TF](https://img.shields.io/badge/Deep%20Learning-PyTorch%20%7C%20TensorFlow-EE4C2C.svg)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Status: Production](https://img.shields.io/badge/Status-Production%20Live-brightgreen.svg)](https://sohailahmed-bsrh-hybrid-cnn-lstm-architecture-app-l7c9yd.streamlit.app/)
+[![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C.svg)](https://pytorch.org/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
+[![Plotly](https://img.shields.io/badge/Visualization-Plotly%20Interactive-3F4F75.svg)](https://plotly.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
 
-## Executive Overview
-The **Hybrid CNN-LSTM Deep Learning Studio** is a dual-modality neural architecture testbench demonstrating the complementary strengths of Convolutional Neural Networks (CNN) for spatial feature extraction and Long Short-Term Memory (LSTM) recurrent networks for sequential temporal/linguistic modeling. Designed for deep learning researchers and students, it provides an interactive playground for exploring layer activations, hidden state gates, and end-to-end inference.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sohailahmed-bsrh/myportfolio/main/assets/images/thumbnail/cnn-vision-lstm-nlp.jpeg" width="850" alt="Hybrid CNN-LSTM Architecture Preview" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);"/>
+</div>
 
-> **Live Production Application:** [Launch Deep Learning Studio](https://sohailahmed-bsrh-hybrid-cnn-lstm-architecture-app-l7c9yd.streamlit.app/)
+## System Overview
+The **Hybrid CNN-LSTM Deep Learning Studio** is an educational and benchmarking research environment illustrating the synergy between Convolutional Neural Networks (CNN) for spatial feature extraction and Long Short-Term Memory (LSTM) recurrent networks for sequential temporal/NLP representation.
+
+> **Live Production Dashboard:** [Open Deep Learning Studio](https://sohailahmed-bsrh-hybrid-cnn-lstm-architecture-app-l7c9yd.streamlit.app/)
 
 ---
 
-## Architecture Topology
+## Dual-Modality Neural Architecture
 
 ```mermaid
 flowchart TD
-    subgraph CNN Spatial Feature Extraction
-        A[Image Input 28x28 / 224x224] --> B[Conv2D 32 Filters + ReLU]
-        B --> C[MaxPool2D 2x2]
-        C --> D[Conv2D 64 Filters + ReLU]
-        D --> E[Global Average Pooling]
+    subgraph Computer Vision Spatial Pipeline
+        A[Input Image Tensor 28x28 / 64x64] --> B[Conv2D Layer 1 + ReLU]
+        B --> C[MaxPool2D Subsampling]
+        C --> D[Conv2D Layer 2 + ReLU]
+        D --> E[Spatial Feature Map Vector]
     end
-    subgraph LSTM Sequential Processing
-        F[Text Token Sequence] --> G[Embedding Layer]
+    subgraph Natural Language Sequential Pipeline
+        F[Input Token Sequence] --> G[Word Embedding Matrix]
         G --> H[Bidirectional LSTM Layer 128 Hidden]
-        H --> I[Attention / Dense Classification]
+        H --> I[Temporal Context State Vector]
     end
-    E --> J[Dense Latent Projection]
+    E --> J[Dense Latent Fusion Layer]
     I --> J
-    J --> K[Softmax Output / Classification]
+    J --> K[Softmax Multi-Class Prediction]
 ```
 
 ---
 
-## Core Modules & Capabilities
+## Interactive Studio Modules
 
 1. **CNN Vision Lab**:
-   - Interactive filter kernel visualizer showing edge detection, blur, and sharpening feature maps.
-   - Classification simulation with activation heatmap overlay.
+   - Interactive convolutional kernel filter inspector (Sobel Edge, Sharpen, Ridge Detection).
+   - Generates activation heatmaps and feature map channels from input image tensors.
 
 2. **LSTM NLP Sentiment Engine**:
-   - Real-time text input testing: Input custom customer feedback or clinical notes to inspect recurrent hidden state memory and classification sentiment confidence.
+   - Token-level sequence simulator demonstrating recurrent cell gating: Forget gate ($f_t$), Input gate ($i_t$), Candidate state ($	ilde{C}_t$), and Output gate ($o_t$).
 
 3. **Mathematical Topology Explainer**:
-   - Interactive breakdown of Conv2D matrix dot-products, pooling dimensional reduction formulas, and LSTM Forget, Input, and Output gates ($f_t, i_t, o_t$).
+   - Mathematical formulas and dimension tracking across all intermediate tensor operations.
 
 ---
 
@@ -65,30 +69,24 @@ streamlit run app.py
 ## Author & Engineering Profile
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/359389843?v=4" width="120" height="120" style="border-radius: 50%; border: 3px solid #4F46E5; box-shadow: 0 4px 14px rgba(0,0,0,0.25);" alt="Sohail Ahmed"/>
+  <img src="https://avatars.githubusercontent.com/u/359389843?v=4" width="115" height="115" style="border-radius: 50%; border: 3px solid #EE4C2C;" alt="Sohail Ahmed"/>
   <br/>
   <h3>Sohail Ahmed</h3>
-  <p><b>AI Engineer | Machine Learning Specialist | Full-Stack AI Developer</b></p>
-  <p><i>Building enterprise machine learning pipelines, predictive healthcare systems, and scalable full-stack AI applications.</i></p>
+  <p><strong>AI Engineer | Machine Learning Specialist | Full-Stack AI Developer</strong></p>
+  <p>Specialized in computer vision pipelines, deep neural architectures, and scalable machine learning systems.</p>
 
   <p>
     <a href="https://github.com/sohailahmed-bsrh" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-sohailahmed--bsrh-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+      <img src="https://img.shields.io/badge/GitHub-sohailahmed--bsrh-181717?style=flat-square&logo=github" alt="GitHub"/>
     </a>
     <a href="https://sohailahmed-bsrh.github.io/myportfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-Live%20Website-FF4B4B?style=for-the-badge&logo=streamlit" alt="Portfolio"/>
-    </a>
-    <a href="https://linkedin.com" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Sohail%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-    </a>
-    <a href="https://kaggle.com" target="_blank">
-      <img src="https://img.shields.io/badge/Kaggle-sohailahmed-20BEFF?style=for-the-badge&logo=kaggle" alt="Kaggle"/>
-    </a>
-    <a href="mailto:bsrh.tech@gmail.com">
-      <img src="https://img.shields.io/badge/Email-bsrh.tech%40gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+      <img src="https://img.shields.io/badge/Portfolio-Live%20Website-0284C7?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
     </a>
     <a href="https://wa.me/923295619719" target="_blank">
-      <img src="https://img.shields.io/badge/WhatsApp-%2B92%20329%205619719-25D366?style=for-the-badge&logo=whatsapp" alt="WhatsApp"/>
+      <img src="https://img.shields.io/badge/WhatsApp-%2B92%20329%205619719-25D366?style=flat-square&logo=whatsapp" alt="WhatsApp"/>
+    </a>
+    <a href="mailto:bsrh.tech@gmail.com">
+      <img src="https://img.shields.io/badge/Email-bsrh.tech%40gmail.com-EA4335?style=flat-square&logo=gmail" alt="Email"/>
     </a>
   </p>
 </div>
@@ -96,4 +94,4 @@ streamlit run app.py
 ---
 
 ### License
-This project is open-source under the [MIT License](LICENSE). Built for academic, industrial research, and clinical analytics benchmarks.
+This repository is licensed under the [MIT License](LICENSE) - free for educational, commercial, and research benchmarking.
