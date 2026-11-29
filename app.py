@@ -12,7 +12,7 @@ from PIL import Image
 # ---------------------------------------------------------
 st.set_page_config(
     page_title="Deep Learning Studio: CNN (Vision) & LSTM (NLP) | Sohail Ahmed",
-    page_icon="🧠",
+    page_icon=None,
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -37,13 +37,13 @@ st.markdown("""
 # Sidebar Navigation
 # ---------------------------------------------------------
 st.sidebar.image("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&q=80", use_container_width=True)
-st.sidebar.title("🧠 Deep Learning Studio")
+st.sidebar.title("Deep Learning Architecture Studio")
 st.sidebar.markdown("**Portfolio Project by Sohail Ahmed**")
 st.sidebar.markdown("---")
 
 studio_mode = st.sidebar.radio(
     "Select Architecture Module",
-    ["👁️ CNN Computer Vision Lab", "📝 LSTM NLP Sentiment Engine", "🏗️ Hybrid Layer Topology & Math"]
+    ["CNN Computer Vision Lab", "LSTM NLP Sentiment Engine", "Hybrid Layer Topology & Math"]
 )
 
 st.sidebar.markdown("---")
@@ -61,7 +61,7 @@ st.markdown('<div class="sub-header">Interactive inspection of convolutional fea
 # ---------------------------------------------------------
 # Module 1: CNN Computer Vision Lab
 # ---------------------------------------------------------
-if studio_mode == "👁️ CNN Computer Vision Lab":
+if studio_mode == "CNN Computer Vision Lab":
     st.subheader("Interactive Convolutional Feature Map Explorer")
     st.markdown("Understand how `Conv2D` layers extract edges, ridges, and spatial features from raw image pixels using mathematical kernels.")
 
@@ -115,7 +115,7 @@ if studio_mode == "👁️ CNN Computer Vision Lab":
 # ---------------------------------------------------------
 # Module 2: LSTM NLP Sentiment Engine
 # ---------------------------------------------------------
-elif studio_mode == "📝 LSTM NLP Sentiment Engine":
+elif studio_mode == "LSTM NLP Sentiment Engine":
     st.subheader("Long Short-Term Memory (LSTM) Recurrent Sequence Classifier")
     st.markdown("Inspect how sequential tokens flow through recurrent gates (Forget, Input, Cell State, Output) to retain contextual memory.")
 
@@ -195,7 +195,7 @@ elif studio_mode == "📝 LSTM NLP Sentiment Engine":
 # ---------------------------------------------------------
 # Module 3: Hybrid Layer Topology
 # ---------------------------------------------------------
-elif studio_mode == "🏗️ Hybrid Layer Topology & Math":
+elif studio_mode == "Hybrid Layer Topology & Math":
     st.subheader("Neural Network Architectural Topology")
     st.markdown(r"""
     ### 1. Convolutional Neural Network (CNN) Mathematical Pipeline
